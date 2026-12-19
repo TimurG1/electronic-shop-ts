@@ -1,5 +1,5 @@
 import './App.css'
-import { ProductCard } from "./components/Product-card";
+import { ProductCard } from "./components/ProductCard";
 import { products } from "./data/data";
 
 function App() {

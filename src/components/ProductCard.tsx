@@ -1,4 +1,4 @@
-import style from "./Product-card.module.scss";
+import style from "./ProductCard.module.scss";
 // tsx
 type ProductCardType = {
   product: {
