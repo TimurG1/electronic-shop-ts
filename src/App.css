@@ -1,65 +1,64 @@
-body{
-    background-color: #121212;
-    color: white;
+body {
+  background-color: #121212;
+  color: white;
 }
-.card-list{
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 15px;
-    margin: 20px 0;
+.card-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin: 20px 0;
 }
-.card{
-    position: relative;
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    padding: 10px;
-
+.card {
+  position: relative;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 10px;
 }
-.card-img{
-    margin-bottom: 10px;
-    width: 100%;
-    aspect-ratio: 1 / 1;
-    object-fit: cover;
-}
-
-.card-title{
-    margin-bottom: 7px;
+.card-img {
+  margin-bottom: 10px;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
 }
 
-.card-wrap{
-   display: flex;
-   column-gap: 5px;
-}
-.card-price{
-    display: block;
-    margin-bottom: 7px;
-}
-.card-price.old-price{
-    text-decoration: line-through;
-}
-.card-price.new-price{
-    color:rgb(153, 37, 37);
-}
-.card-discount{
-    color: #121212;
-    background-color: rgba(219, 38, 38, 0.719);
-    padding: 5px 10px;
-    top: 20px;
-    right: 20px;
-    border-radius: 10px;
-    position: absolute;
+.card-title {
+  margin-bottom: 7px;
 }
 
-.card-new{
-    color: green;
-    background-color: rgba(0, 250, 0, 0.3);
-    padding: 5px 10px;
-    top: 20px;
-    right: 20px;
-    border-radius: 10px;
-    position: absolute;
+.card-wrap {
+  display: flex;
+  column-gap: 5px;
 }
-.card-btn{
-    padding: 1px 3px;
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    border-radius: 5px;
+.card-price {
+  display: block;
+  margin-bottom: 7px;
+}
+.card-price.old-price {
+  text-decoration: line-through;
+}
+.card-price.new-price {
+  color: rgb(153, 37, 37);
+}
+.card-discount {
+  color: #121212;
+  background-color: rgba(219, 38, 38, 0.719);
+  padding: 5px 10px;
+  top: 20px;
+  right: 20px;
+  border-radius: 10px;
+  position: absolute;
+}
+
+.card-new {
+  color: green;
+  background-color: rgba(0, 250, 0, 0.3);
+  padding: 5px 10px;
+  top: 20px;
+  right: 20px;
+  border-radius: 10px;
+  position: absolute;
+}
+.card-btn {
+  padding: 1px 3px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 5px;
 }
